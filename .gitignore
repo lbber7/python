@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# PySpark artifacts
+metastore_db/
+derby.log
+spark-warehouse/
+
+# OS
+Thumbs.db
+.DS_Store

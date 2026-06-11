@@ -1,0 +1,27 @@
+{
+    // === Python 解释器：直接指向 pyspark 环境 ===
+    "python.defaultInterpreterPath": "D:\\py\\Anaconda3\\envs\\pyspark\\python.exe",
+
+    // === 关键：禁用 conda 终端激活（避免 GBK 编码崩溃）===
+    "python.terminal.activateEnvironment": false,
+    "python.terminal.activateEnvInCurrentTerminal": false,
+
+    // === 终端启动时注入 pyspark 环境的 PATH ===
+    "terminal.integrated.env.windows": {
+        "PATH": "D:\\py\\Anaconda3\\envs\\pyspark;D:\\py\\Anaconda3\\envs\\pyspark\\Scripts;D:\\py\\Anaconda3\\envs\\pyspark\\Library\\bin;${env:PATH}",
+        "PYTHONIOENCODING": "utf-8",
+        "PYSPARK_PYTHON": "D:\\py\\Anaconda3\\envs\\pyspark\\python.exe",
+        "PYSPARK_DRIVER_PYTHON": "D:\\py\\Anaconda3\\envs\\pyspark\\python.exe",
+        "SPARK_LOCAL_IP": "127.0.0.1"
+    },
+
+    // === Code Runner 扩展：直接用 pyspark 的 Python 运行 ===
+    "code-runner.executorMap": {
+        "python": "D:\\py\\Anaconda3\\envs\\pyspark\\python.exe -u"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.preserveFocus": false,
+
+    // === 文件编码 ===
+    "files.encoding": "utf8"
+}
